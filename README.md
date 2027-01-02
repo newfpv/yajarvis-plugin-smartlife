@@ -1,6 +1,6 @@
 # Smart Life
 
-**Официальный плагин [YaJarvis](https://github.com/newfpv/YaJarvis)** · Rust · v1.0.2
+**Официальный плагин [YaJarvis](https://github.com/newfpv/YaJarvis)** · Rust · v1.0.3
 
 Лампы, розетки и датчики Smart Life. Команды идут по домашней сети, облако — запасной путь.
 
